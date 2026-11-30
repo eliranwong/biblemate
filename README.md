@@ -1,6 +1,8 @@
 # BibleMate AI
 
 > [!IMPORTANT]
+> **Latest Project:** **[BibleMate Desktop](https://github.com/eliranwong/biblematedesktop)** — Completely rewritten in **Go**, with standalone binary files available for **Windows**, **macOS**, and **Linux**.
+>
 > **Flagship Projects & Seamless Integration:** The two flagship projects of the BibleMate ecosystem are **[BibleMate Web](https://github.com/eliranwong/biblemateweb)** and **[BibleMate Agentic Workspace](https://github.com/eliranwong/biblemate-agentic-workspace)**.
 > You can use them together with **seamless single-server integration** inside BibleMate Web via **Studio Mode** (as a standalone tool tab or side-by-side inside the **Multi-Tool Workspace**). See the [Studio Mode Guide](https://github.com/eliranwong/biblemateweb/blob/main/docs/english/ai_features/studio_mode.md) for setup details.
 
@@ -24,6 +26,7 @@
 
 BibleMate AI is a comprehensive Bible study suite that represents a major upgrade from the [UniqueBible App](https://github.com/eliranwong/UniqueBible). It offers multiple interfaces and deployment options to suit different use cases:
 
+- **Desktop App** - Native cross-platform desktop application rewritten in Go (binaries for Windows, macOS, and Linux)
 - **CLI/TUI** - Command-line interface for terminal users
 - **Web GUI** - Modern web interface accessible from any browser
 - **MCP Server** - Model Context Protocol integration for AI assistants
@@ -179,6 +182,11 @@ curl -L -O https://github.com/eliranwong/biblemate-agentic-workspace/raw/main/ma
 antigravity-ide # or 'antigravity' (GUI without text editor) or agy (Antigravity CLI)
 ```
 
+### 6. BibleMate Desktop (Go)
+- **Repository:** https://github.com/eliranwong/biblematedesktop
+- **Language:** Completely rewritten in **Go**
+- **Platforms:** Standalone binary files available for **Windows**, **macOS**, and **Linux** (see [Releases](https://github.com/eliranwong/biblematedesktop/releases))
+
 ## Related Projects
 
 BibleMate AI builds upon and integrates with several projects:
@@ -194,7 +202,8 @@ BibleMate AI builds upon and integrates with several projects:
 - [AgentMake AI MCP](https://github.com/eliranwong/agentmakemcp) - MCP integration
 - [TeamGen AI](https://github.com/eliranwong/teamgenai) - Multi-agent collaboration
 
-### Workspace & IDE Integrations
+### Desktop & Workspace Integrations
+- [BibleMate Desktop](https://github.com/eliranwong/biblematedesktop) - The latest project, completely rewritten in the **Go** language, providing standalone binary files for **Windows**, **macOS**, and **Linux**.
 - [Biblemate Agentic Workspace](https://github.com/eliranwong/biblemate-agentic-workspace) - The latest new advance and a big upgrade from all previous BibleMate AI work, fully agent-driven with specialized AI personas and modular study skills.
 
 ### Bible-Specific Tools
